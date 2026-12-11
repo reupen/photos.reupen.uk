@@ -35,8 +35,8 @@ const service: LocalImageService = {
 
     return url
   },
-  parseURL(url, imageConfig, logger) {
-    const transform = baseService.parseURL(url, imageConfig, logger)
+  async parseURL(url, imageConfig, logger) {
+    const transform = await baseService.parseURL(url, imageConfig, logger)
 
     if (transform === undefined) return undefined
 
