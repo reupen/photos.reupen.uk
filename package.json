@@ -47,7 +47,7 @@
     "@types/html-to-text": "^9.0.4",
     "@types/node": "^22.19.11",
     "clsx": "^2.1.1",
-    "cssnano": "^9.9.0",
+    "cssnano": "^10.3.0",
     "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
     "eslint-plugin-jsx-a11y-x": "^0.2.1",
