@@ -253,8 +253,8 @@ importers:
         specifier: ^5.14.0
         version: 5.14.0(eslint@10.17.0)(typescript@6.0.3)
       exiftool-vendored:
-        specifier: ^37.2.0
-        version: 37.2.0
+        specifier: ^39.6.0
+        version: 39.6.0
       globals:
         specifier: ^17.3.0
         version: 17.3.0
@@ -1388,8 +1388,8 @@ packages:
     resolution: {integrity: sha512-tmmZ3lQxAe/k/+rNnXQRawJ4NjxO2hqiOLTHvWchtGZULp4RyFeh6aU4XdOYBFe2KE1oShQTv4AblOs2iOrNnQ==}
     engines: {node: '>= 10.0.0'}
 
-  '@photostructure/tz-lookup@11.6.1':
-    resolution: {integrity: sha512-azPdhOkwEyNFed8hSR7/U5Xe9eMO3YfbGYUnW3R9wlseimxSw6IkFaYAInDTb1KlbuwTOMzpa5oPcpAOXUM29A==}
+  '@photostructure/tz-lookup@11.8.0':
+    resolution: {integrity: sha512-RvTkAjjWAfgvoaHVXugwi9XOw4rwyrL8wuqox4PwRLW9FZwpmPhNUY31MgY7k5avK6sbD9S7i1/rUtM4A310/g==}
 
   '@pkgr/core@0.3.6':
     resolution: {integrity: sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA==}
@@ -1674,8 +1674,8 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@types/luxon@3.7.5':
-    resolution: {integrity: sha512-jJ41Q4z6ZVO260MNDdHfW7+7a5iMiX8Mr6ZJHcmgrvhZha6dz5704o/lF2kKl6URjH6ivEL97w9xS/MgpJEphg==}
+  '@types/luxon@3.7.6':
+    resolution: {integrity: sha512-6KSjliQAXK8ZLgFQO4B7iE4Rpf/B3rItzCFuXezBY/XIAGxOdLd7vRNK9/StRPwiS/yJsVbB7HKpW46B8tcEuQ==}
 
   '@types/mdast@4.0.4':
     resolution: {integrity: sha512-kGaNbPh1k7AFzgpud/gMdvIm5xuECykRR+JnWKQno9TAXVa6WIVCGTPvYGekIDL4uwCZQSYbUxNBSb1aUo79oA==}
@@ -1897,8 +1897,8 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  batch-cluster@19.0.1:
-    resolution: {integrity: sha512-wvTLv55uW91KmV6N2R6sQrd6IuUw9F4ScyPQiWSHhZPKfex1N33JRLZR0nyA1S0UF1UvBypH2KrMJwsyo4ynWw==}
+  batch-cluster@19.6.0:
+    resolution: {integrity: sha512-tibOaQDbkVOLYXDTfEodesAdalJfeE84+R79RcjMm0YcP+NWIKolfIOO6xvu65CVtQWnl3BOGuUDT1HVynExVQ==}
     engines: {node: '>=22'}
 
   boolbase@1.0.0:
@@ -2255,17 +2255,17 @@ packages:
     resolution: {integrity: sha512-adbxcyWV46qiHyvSp50TKt05tB4tK3HcmF7/nxfAdhnox83seTDbwnaqKO4sXRy7roHAIFqJP/Rw/AuEbX61LA==}
     engines: {node: '>=6'}
 
-  exiftool-vendored.exe@13.59.2:
-    resolution: {integrity: sha512-U0l0CApIGO+AjpFYCiNCApQsMdlf6sqCyEl4wlKKqvwVAEVcvMRw91k7zj32OPFZE+/+XlLFsc6876MpOqBLiw==}
+  exiftool-vendored.exe@13.69.0:
+    resolution: {integrity: sha512-grPgFOqR9pcwnuTNiokY2GNbK3hpxzkSRv4VB0EGngqpgn/6L+KweGHSz70fTsPYsbBsxyhz9GklMg1UKe/Z5g==}
     os: [win32]
 
-  exiftool-vendored.pl@13.59.2:
-    resolution: {integrity: sha512-5B80JT9phZSUsc7zz77rQ6DfW0YssTpJ5qW/1bOH1N8XQq/jcn+9eRW9HFwhVT9uoIliw9Fg007ST3pUzQIzyw==}
+  exiftool-vendored.pl@13.69.0:
+    resolution: {integrity: sha512-tCbhL4cDt2PcYOmuXb0QX+njNNALqKECpMe4o+HhtV6KY7aCSvOyeb3rGpglXi9BSJeuMb7dTkKeER4twShAnw==}
     os: ['!win32']
     hasBin: true
 
-  exiftool-vendored@37.2.0:
-    resolution: {integrity: sha512-M3xlGHyCvnahAAj1nBcC47Ucrpge/i9vb/UP9zdmbFHSSrJ1VxhCXVUD7ehswtGzdoaZ6qObmsUi+omJ8jk7Zw==}
+  exiftool-vendored@39.6.0:
+    resolution: {integrity: sha512-qM3cGibHvxz41ogjeGrvFOUCAm8yKjjWigMHX8AFJampPGEWO+I1kOQxLuumBU4yr2en/j3gc+DlHVVSrK/fog==}
     engines: {node: '>=22'}
 
   extend@3.0.2:
@@ -4725,7 +4725,7 @@ snapshots:
       '@parcel/watcher-win32-x64': 2.5.6
     optional: true
 
-  '@photostructure/tz-lookup@11.6.1': {}
+  '@photostructure/tz-lookup@11.8.0': {}
 
   '@pkgr/core@0.3.6': {}
 
@@ -4963,7 +4963,7 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@types/luxon@3.7.5': {}
+  '@types/luxon@3.7.6': {}
 
   '@types/mdast@4.0.4':
     dependencies:
@@ -5401,7 +5401,7 @@ snapshots:
 
   baseline-browser-mapping@2.11.40: {}
 
-  batch-cluster@19.0.1: {}
+  batch-cluster@19.6.0: {}
 
   boolbase@1.0.0: {}
 
@@ -5774,22 +5774,22 @@ snapshots:
       signal-exit: 3.0.7
       strip-eof: 1.0.0
 
-  exiftool-vendored.exe@13.59.2:
+  exiftool-vendored.exe@13.69.0:
     optional: true
 
-  exiftool-vendored.pl@13.59.2:
+  exiftool-vendored.pl@13.69.0:
     optional: true
 
-  exiftool-vendored@37.2.0:
+  exiftool-vendored@39.6.0:
     dependencies:
-      '@photostructure/tz-lookup': 11.6.1
-      '@types/luxon': 3.7.5
-      batch-cluster: 19.0.1
+      '@photostructure/tz-lookup': 11.8.0
+      '@types/luxon': 3.7.6
+      batch-cluster: 19.6.0
       he: 1.2.0
       luxon: 3.7.2
     optionalDependencies:
-      exiftool-vendored.exe: 13.59.2
-      exiftool-vendored.pl: 13.59.2
+      exiftool-vendored.exe: 13.69.0
+      exiftool-vendored.pl: 13.69.0
 
   extend@3.0.2: {}
 

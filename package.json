@@ -52,7 +52,7 @@
     "eslint-plugin-astro": "^3.2.3",
     "eslint-plugin-jsx-a11y-x": "^0.2.1",
     "eslint-plugin-perfectionist": "^5.14.0",
-    "exiftool-vendored": "^37.2.0",
+    "exiftool-vendored": "^39.6.0",
     "globals": "^17.3.0",
     "html-to-text": "^10.0.1",
     "postcss-custom-media": "^12.0.4",
